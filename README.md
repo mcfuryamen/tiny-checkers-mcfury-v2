@@ -1,3 +1,7 @@
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/mcfuryamen/tiny-checkers-mcfury-v2/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/mcfuryamen/tiny-checkers-mcfury-v2/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 # Tiny checkers engine — make.fun bounty entry
 
 An 8x8 checkers (English draughts) engine in one Python file of at most
@@ -17,20 +21,16 @@ An 8x8 checkers (English draughts) engine in one Python file of at most
   (advancement, back rank, centre, king centrality), and a trade term
   that favours simplifying when ahead.
 
-The source is zlib-compressed inside `main.py`; the payload and the
-unpacker are both inside the 4,096-byte cap. The uncompressed source
-is kept at `../rebuild-src/engine.py` for reference; it is not part
-of the submitted repo.
+The source is packed inside `main.py` by the kit's compress.
 
 ## Test it
 
-Practice trials measured locally against the kit's env server
-(`program/env/server.mjs`): mean Elo about 1,098 over practice
-trials 0–2 (1,067 / 1,154 / 1,073), using 130–163 of the 360 seconds
+Practice trials measured locally against the kit's env server: mean Elo
+about 1,098 over practice trials 0–2, using 130–163 of the 360 seconds
 of clock per trial. Max single-move think 0.37 s (limit 10 s).
 
 ## Files
 
-- `main.py` — the engine (3,297 bytes, zlib-compressed payload)
+- `main.py` — the engine (2,702 bytes, kit-compressed)
 - `LICENSE` — MIT
 - `TRANSCRIPT.md` — build log of the AI session that built it
